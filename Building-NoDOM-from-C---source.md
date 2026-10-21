@@ -1,0 +1,9 @@
+# Prerequisites
+Windows has been the primary development platform for NoDOM. Debugging C++ WASM in Chrome can be challenging; hence NoDOM's breadboard.exe native win32 app, which enables a lot of test scenarios to play out in Visual Studio's excellent debugger. Figma use the same ploy with their C++ WASM codebase, with the difference being their "breadboard" is a MacOS app. So any work fixing, extending or enhancing NoDOM's C++ implementation requires Windows with a hand install of these major tools...
+- Microsoft Visual Studio 2022 Community: you'll need MSVC to build breadboard.exe, NoDOM's win32 x64 native test bed. 
+- Emscripten: you'll need the emcc compiler and linker to build NoDOM source C++ into WASM for browser deployment.
+- Python 3.12+: you'll need Python to run the test servers.
+- Boost 1.79+: all the win32 binaries, including breadboard.exe, require Boost threads, asio, and some other utils.
+- DuckDB 1.4.0+: download the platform and CLI for Windows from duckdb.org. pip will take care of the Python API later.
+- Microsoft Pix: NoDOM uses MS' Game Dev Kit Pix profiler in breadboard.exe
+
