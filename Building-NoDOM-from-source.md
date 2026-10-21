@@ -37,6 +37,6 @@ To launch MSVC at the command line so it picks up correct paths for DLLs etc
 
 `start devenv`
 
-Inside MSVC load src\cpp\breadboard.sln
+Inside MSVC load `src\cpp\breadboard.sln`
 
 
