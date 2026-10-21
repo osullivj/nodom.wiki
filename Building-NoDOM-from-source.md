@@ -23,7 +23,9 @@ Now you can run these three scripts in sh
 
 `
 ndroot
+
 ndinit
+
 ndide
 
 `
