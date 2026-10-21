@@ -13,16 +13,20 @@ Windows has been the primary development platform for NoDOM. Debugging C++ WASM 
 `
 git clone https://github.com/osullivj/nodom.git
 cd nodom\sh
-# edit ndroot.bat to match your install paths for the tools above. 
-# overlook ND_WABT_HOME and ND_SSL_HOME pro tem
+`
+Now edit ndroot.bat to match your install paths for the tools above. 
+Overlook ND_WABT_HOME and ND_SSL_HOME settings in ndroot.bat pro tem.
+Now you can run these three scripts in sh
+`
 ndroot
 ndinit
 ndide
-# Your DOS box will now have an environment configured for MSVC and emcc builds
-# For instance...
-make -f Makefile.nodom_duck
-# Launch MSVC at the command line so it picks up correct paths for DLLs etc
-start devenv
-# Inside MSVC load src\cpp\breadboard.sln
 `
+Your DOS box will now have an environment configured for MSVC and emcc builds
+For instance...
+`make -f Makefile.nodom_duck`
+To launch MSVC at the command line so it picks up correct paths for DLLs etc
+`start devenv`
+Inside MSVC load src\cpp\breadboard.sln
+
 
