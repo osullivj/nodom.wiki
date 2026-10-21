@@ -10,5 +10,19 @@ Windows has been the primary development platform for NoDOM. Debugging C++ WASM 
 
 "choco install" is a great way to get utils like make on Windows these days. Once you have these major tools in your Windows dev env you're ready to build NoDOM from source. Start with a git clone...
 
-`git clone https://github.com/osullivj/nodom.git`
+`
+git clone https://github.com/osullivj/nodom.git
+cd nodom\sh
+# edit ndroot.bat to match your install paths for the tools above. 
+# overlook ND_WABT_HOME and ND_SSL_HOME pro tem
+ndroot
+ndinit
+ndide
+# Your DOS box will now have an environment configured for MSVC and emcc builds
+# For instance...
+make -f Makefile.nodom_duck
+# Launch MSVC at the command line so it picks up correct paths for DLLs etc
+start devenv
+# Inside MSVC load src\cpp\breadboard.sln
+`
 
