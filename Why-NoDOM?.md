@@ -18,3 +18,5 @@ Google: aim for below 200ms
 
 The simple fact that Google’s own benchmarks rate an LCP of under 2.5s as good tells us all we need to know. I know from long experience that it’s not good enough for the trading floor. Hence the success of specialist companies like AG Grid focused on making 2D grids of numbers update faster in JS. 
 
+![alt](url)
+![Uploading Typical_Web_SPA_Architecture.png…]()
