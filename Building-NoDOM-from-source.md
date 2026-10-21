@@ -8,25 +8,34 @@ Windows has been the primary development platform for NoDOM. Debugging C++ WASM 
 - Microsoft Pix: NoDOM uses MS' Game Dev Kit Pix profiler in breadboard.exe
 - GNU Make: we use old fashioned make files to drive the Emscripten WASM build.
 
-"choco install" is a great way to get utils like make on Windows these days. Once you have these major tools in your Windows dev env you're ready to build NoDOM from source. Start with a git clone...
+"choco install" is a great way to get utils like make on Windows these days.
+Once you have these major tools in your Windows dev env you're ready to build NoDOM from source.
+Start with a git clone...
 
 `
 git clone https://github.com/osullivj/nodom.git
 cd nodom\sh
 `
+
 Now edit ndroot.bat to match your install paths for the tools above. 
 Overlook ND_WABT_HOME and ND_SSL_HOME settings in ndroot.bat pro tem.
 Now you can run these three scripts in sh
+
 `
 ndroot
 ndinit
 ndide
+
 `
 Your DOS box will now have an environment configured for MSVC and emcc builds
 For instance...
+
 `make -f Makefile.nodom_duck`
+
 To launch MSVC at the command line so it picks up correct paths for DLLs etc
+
 `start devenv`
+
 Inside MSVC load src\cpp\breadboard.sln
 
 
