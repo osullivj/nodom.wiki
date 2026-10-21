@@ -6,4 +6,9 @@ Windows has been the primary development platform for NoDOM. Debugging C++ WASM 
 - Boost 1.79+: all the win32 binaries, including breadboard.exe, require Boost threads, asio, and some other utils.
 - DuckDB 1.4.0+: download the platform and CLI for Windows from duckdb.org. pip will take care of the Python API later.
 - Microsoft Pix: NoDOM uses MS' Game Dev Kit Pix profiler in breadboard.exe
+- GNU Make: we use old fashioned make files to drive the Emscripten WASM build.
+
+"choco install" is a great way to get utils like make on Windows these days. Once you have these major tools in your Windows dev env you're ready to build NoDOM from source. Start with a git clone...
+
+`git clone https://github.com/osullivj/nodom.git`
 
