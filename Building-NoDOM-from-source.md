@@ -13,6 +13,7 @@ Once you have these major tools in your Windows dev env you're ready to build No
 Start with a git clone...
 
 `git clone https://github.com/osullivj/nodom.git`
+
 `cd nodom\sh`
 
 
