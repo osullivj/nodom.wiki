@@ -16,6 +16,5 @@ Google: under 2.5s is good, over 4s is poor
 Click response time.
 Google: aim for below 200ms
 
-The simple fact that Google’s own benchmarks rate an LCP of under 2.5s as good tells us all we need to know. I know from long experience that it’s not good enough for the trading floor. Hence the success of specialist companies like AG Grid focused on making 2D grids of numbers update faster in JS. 
-
-<img width="1729" height="1245" alt="Typical_Web_SPA_Architecture" src="https://github.com/user-attachments/assets/eb2c372f-44c9-41ea-ae03-1bb0ba9fc442" />
+The simple fact that Google’s own benchmarks rate an LCP of under 2.5s as good tells us all we need to know. I know from long experience that it’s not good enough for the trading floor. Hence the success of specialist companies like AG Grid focused on making 2D grids of numbers update faster in JS. Take a look at the roundtrips in section 3 of the diagram below; these are the expensive paints and interactions that Google's standards highlight.
+<img width="2179" height="1263" alt="Typical_Web_SPA_Architecture" src="https://github.com/user-attachments/assets/bfa63fc4-ce78-43ea-9884-f41eae6c422d" />
