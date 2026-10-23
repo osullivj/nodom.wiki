@@ -4,6 +4,8 @@ Initially the NoDOM app loading process is very similar to that of an SPA app; h
 
 **nodom.js**: think of nodom.js as a dynamic linker loading a DLL or .so. In this case the DLL is nodom.wasm, which has the NoDOM render engine.nodom.js downloads nodom.wasm, and invokes Chrome's WebAssembly API to load and link the wasm. If you look towards the bottom of nodom.js, you'll see the JS code that does `callMain(args)`; this is where control passes to C++ wasm, and is the end of the conventional HTML page load. Continue below this diagram for more detail on the WebSock stage of the loading process.
 
+**nodom.wasm** is compiled from C++ by emscripten's emcc, which uses clang. This is where the heavy lifting happens.
+
 <img width="2000" height="800" alt="nodom_app_load" src="https://github.com/user-attachments/assets/576601b5-e242-40df-b2c9-13549156cc2d" />
 
 
