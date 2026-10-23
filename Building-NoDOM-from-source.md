@@ -20,14 +20,13 @@ cd nodom\sh
 
 Now edit ndroot.bat to match your install paths for the tools above. 
 Overlook ND_WABT_HOME and ND_SSL_HOME settings in ndroot.bat pro tem.
-Now you can run these three scripts in sh
+Now you can run these three scripts in sh...
 
-
-`ndroot`
-
-`ndinit`
-
-`ndide`
+```
+ndroot
+ndinit
+ndide
+```
 
 Your DOS box will now have an environment configured for MSVC and emcc builds
 For instance...
