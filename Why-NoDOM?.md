@@ -4,15 +4,15 @@ The answer is simple: no, because SPA Web architectures are too slow for the mos
 
 Why are they too slow? Because they the browser main thread is doing all the work: CSS and HTML rendering as well as executing JavaScript. The result is sluggish and unresponsive websites. So it's hardly surprising that Google’s own Web UI standards define three key benchmarks…
 
-### First Contentful Paint
+*First Contentful Paint*
 How long for first page render?
 Google: ideally under 1.8s
 
-### Largest Contentful Paint
+*Largest Contentful Paint*
 How long for most complex page render?
 Google: under 2.5s is good, over 4s is poor
 
-### Interaction to Next Paint
+*Interaction to Next Paint*
 Click response time.
 Google: aim for below 200ms
 
