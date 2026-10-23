@@ -8,6 +8,6 @@ Initially the NoDOM app loading process is very similar to that of an SPA app; h
 
 <img width="2000" height="800" alt="nodom_app_load" src="https://github.com/user-attachments/assets/576601b5-e242-40df-b2c9-13549156cc2d" />
 
-
+The first thing nodom.wasm does after init is to request data and layout from the server. Naturally, CORS means we cannot open a websock to a different server, so nodom.wasm will hit the same endpoint that served it for the app description JSON.
 
 <img width="2000" height="800" alt="nodom_app_json" src="https://github.com/user-attachments/assets/696e5657-193b-4adb-a341-e19c63f012e3" />
