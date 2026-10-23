@@ -12,9 +12,10 @@ Windows has been the primary development platform for NoDOM. Debugging C++ WASM 
 Once you have these major tools in your Windows dev env you're ready to build NoDOM from source.
 Start with a git clone...
 
-`git clone https://github.com/osullivj/nodom.git`
-
-`cd nodom\sh`
+```
+git clone https://github.com/osullivj/nodom.git
+cd nodom\sh
+```
 
 
 Now edit ndroot.bat to match your install paths for the tools above. 
