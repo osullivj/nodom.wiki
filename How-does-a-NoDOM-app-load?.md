@@ -8,4 +8,4 @@ Initially the NoDOM app loading process is very similar to that of an SPA app; h
 
 
 
-<img width="3000" height="2822" alt="nodom_app_json" src="https://github.com/user-attachments/assets/696e5657-193b-4adb-a341-e19c63f012e3" />
+<img width="2000" height="800" alt="nodom_app_json" src="https://github.com/user-attachments/assets/696e5657-193b-4adb-a341-e19c63f012e3" />
