@@ -14,9 +14,10 @@ Start with a git clone...
 
 ```
 git clone https://github.com/osullivj/nodom.git
-cd nodom\sh
+cd nodom
+git submodule update --init --recursive
+cd sh
 ```
-
 
 Now edit ndroot.bat to match your install paths for the tools above. 
 Overlook ND_WABT_HOME and ND_SSL_HOME settings in ndroot.bat pro tem.
