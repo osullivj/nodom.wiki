@@ -5,3 +5,7 @@ NoDOM has three caches: the data layout cache, the bulk cache, and finally, the 
 **Bulk cache**: NoDOM has a close integration with DuckDB-WASM for bulk data. DuckDB-WASM gives NoDOM a SQL API for bulk data like cpty or instrument static. We use DuckDB-WASM to fetch parquet from our example servers for eg instrument static.
 
 **Live cache**: NoDOM's live cache provides a fast path for market data, quotes, prices and analytics arriving by WebSock.
+
+This diagram shows Chrome running the fin_server example. The top pane with ticker symbols is sourced from the bulk cache, from DuckDB-WASM, and is rendered using the BulkTable widget. Below it is a LiveTable showing us the live cache of faked market data.  At the bottom right you see the MemEdit widget displaying the memory underlying the mid column in the live table.
+
+<img width="2959" height="1928" alt="nodom_fin" src="https://github.com/user-attachments/assets/99db4985-7793-4c11-b513-16758c768c8e" />
