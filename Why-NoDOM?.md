@@ -2,7 +2,7 @@ You may well ask, why another Web GUI architecture, surely React is the final wo
 
 The answer is simple: no, because SPA Web architectures are too slow for the most demanding applications.
 
-Why are they too slow? Because they the browser main thread is doing all the work: CSS and HTML rendering as well as executing JavaScript. The result is sluggish and unresponsive websites. So it's hardly surprising that Google’s own Web UI standards define three key benchmarks…
+Why are they too slow? Because the browser main thread is doing all the work: CSS and HTML rendering as well as executing JavaScript. The result is sluggish and unresponsive websites. So it's hardly surprising that Google’s own Web UI standards define three key benchmarks…
 
 __First Contentful Paint__
 How long for first page render?
