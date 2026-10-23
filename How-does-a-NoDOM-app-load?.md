@@ -2,6 +2,6 @@ Initially the NoDOM app loading process is very similar to that of an SPA app; h
 
 **shell.html**: called shell.html because it is the shell for the app loading process. shell.html has minimal HTML: body has only two child elements, canvas and script. It's primary purpose is to load nodom.js
 
-**nodom.js**: think of nodom.js as a dynamic linker loading a DLL or .so. In this case the DLL is nodom.wasm, which has the NoDOM render engine.
+**nodom.js**: think of nodom.js as a dynamic linker loading a DLL or .so. In this case the DLL is nodom.wasm, which has the NoDOM render engine.nodom.js downloads nodom.wasm, and invokes Chrome's WebAssembly API to load and link the wasm. If you look towards the bottom of nodom.js, you'll see the JS code that does `callMain(args)`; this is where control passes to C++ wasm.
 
 <img width="2000" height="800" alt="nodom_app_load" src="https://github.com/user-attachments/assets/576601b5-e242-40df-b2c9-13549156cc2d" />
