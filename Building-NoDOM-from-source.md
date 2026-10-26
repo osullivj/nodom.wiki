@@ -29,7 +29,7 @@ ndinit
 ndide
 ```
 
-Your DOS box will now have an environment configured for MSVC and emcc builds
+Your DOS box will now have an environment configured for MSVC and emcc builds.
 For instance, for the wasm build...
 
 ```
