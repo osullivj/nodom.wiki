@@ -11,11 +11,11 @@ ND_HOME
 ¦   Makefile.nodom_duck
 ¦   Makefile.nodom_func
 ¦   README.md
-¦   requirements.txt
+¦   requirements.txt  # python venv spec
 ¦       
-+---bld
++---bld  # bld is the target dir for all Makefiles ergo all emscripten build steps
 ¦       
-+---cfg
++---cfg  # win32 exes like breadboard get config here
 ¦       add_config.json
 ¦       add_layout.ini
 ¦       bb_init_data.json
@@ -39,7 +39,7 @@ ND_HOME
 ¦       
 +---dat
 ¦
-+---lib
++---lib  # "git submodule update --init --recursive" to populate
 ¦   +---fmt
 ¦   +---imgui 
 ¦   +---imgui_club
