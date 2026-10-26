@@ -56,6 +56,13 @@ To launch MSVC at the command line so it picks up correct paths for DLLs etc run
 * Load breadboard.sln and attempt build
 * If build fails close MSVC and the DOS box and try again...
 
+Once C++ builds are succeeding in MSVC you can be confident the paths set in your `sh\ndroot.bat` are correct. Now you can create the virtual env for the example Python servers...
+
+```
+cd %ND_HOME%\sh
+venv.bat
+```
+
 
 
 
