@@ -47,6 +47,16 @@ To launch MSVC at the command line so it picks up correct paths for DLLs etc run
 
 `start devenv`
 
-...NB this must be in the same DOS box where you did `ndroot,ndinit,ndide` as the MSVC project files use the env vars setup in `ndroot.bat`. Once Visual Studio has started load `src\cpp\breadboard.sln`
+...NB this must be in the same DOS box where you did `ndroot,ndinit,ndide` as the MSVC project files use the env vars setup in `ndroot.bat`. Once Visual Studio has started load `src\cpp\breadboard.sln`. At this stage any build errors will likely be path related. It is probable you'll have to go around this loop a few times...
+
+* New Command Prompt ("DOS box")
+* cd <my_root_dir>/nodom/sh
+* Edit paths in ndroot.bat
+* Run ndroot,ndinit,ndide,"start devenv" sequence
+* Load breadboard.sln and attempt build
+* If build fails close MSVC and the DOS box and try again...
+
+
+
 
 
