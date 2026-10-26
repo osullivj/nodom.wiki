@@ -1,3 +1,4 @@
+Bear in mind that C++ processes must be launched with NoDOM env vars set. Which means it must be run in a command prompt where you've executed the `ndroot,ndinit,ndide` sequence. Python example server processes are less demanding and can be launched without any specific env var requirements.
 **add_server**: to run the Python server...
 ```
 cd %ND_HOME%\src\py
