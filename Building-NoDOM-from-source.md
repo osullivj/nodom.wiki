@@ -19,8 +19,8 @@ git submodule update --init --recursive
 cd sh
 ```
 
-Now edit ndroot.bat to match your install paths for the tools above. 
-Overlook ND_WABT_HOME and ND_SSL_HOME settings in ndroot.bat pro tem.
+Now edit `ndroot.bat` to match your install paths for the tools above. 
+Overlook `ND_WABT_HOME` and `ND_SSL_HOME` settings in `ndroot.bat` pro tem.
 Now you can run these three scripts in sh...
 
 ```
@@ -30,7 +30,7 @@ ndide
 ```
 
 Your DOS box will now have an environment configured for MSVC and emcc builds
-For instance...
+For instance, for the wasm build...
 
 ```
 # bld nodom without DuckDB bulk cache
@@ -43,10 +43,10 @@ make -f Makefile.nodom_duck clean
 make -f Makefile.nodom_duck web
 ```
 
-To launch MSVC at the command line so it picks up correct paths for DLLs etc
+To launch MSVC at the command line so it picks up correct paths for DLLs etc run this in your DOS box...
 
 `start devenv`
 
-Inside MSVC load `src\cpp\breadboard.sln`
+...NB this must be in the same DOS box where you did `ndroot,ndinit,ndide` as the MSVC project files use the env vars setup in `ndroot.bat`. Once Visual Studio has started load `src\cpp\breadboard.sln`
 
 
