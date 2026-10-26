@@ -15,7 +15,7 @@ ND_HOME
 ¦       
 +---bld  # bld is the target dir for all Makefiles ergo all emscripten build steps
 ¦       
-+---cfg  # win32 exes like breadboard get config here
++---cfg  # win32 binaries like breadboard.exe get config here
 ¦       add_config.json
 ¦       add_layout.ini
 ¦       bb_init_data.json
