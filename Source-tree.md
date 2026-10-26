@@ -1,4 +1,4 @@
-Some notes on the names and purposes of the NoDOM source tree folders.
+Some notes on the names and purposes of the NoDOM source tree folders. Yes, there's a node_modules subdir because emscripten invokes node as part of its build process. To get rid of pesky node.exe instances in your Windows process table `taskkill /f /im node.exe`
 
 
 ```
