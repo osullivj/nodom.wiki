@@ -48,7 +48,7 @@ ND_HOME
 ¦                       
 +---log
 ¦           
-+---node_modules
++---node_modules  # created by make as node is part of emscripten build process
 ¦                   
 +---sh
 ¦       ndide.bat
@@ -60,7 +60,7 @@ ND_HOME
 ¦       
 +---src
 ¦   ¦   
-¦   +---cpp
+¦   +---cpp # this is the core NoDOM impl both wasm and win32
 ¦   ¦   ¦   breadboard.rc
 ¦   ¦   ¦   breadboard.sln
 ¦   ¦   ¦   breadboard.vcxproj
@@ -95,7 +95,7 @@ ND_HOME
 ¦   ¦   ¦                   
 ¦   ¦   +---Release
 ¦   ¦               
-¦   +---py
+¦   +---py  # example server code
 ¦   ¦       add_server.py
 ¦   ¦       dev_server.py
 ¦   ¦       duck_server.py
@@ -106,7 +106,7 @@ ND_HOME
 ¦   ¦       pq_server.py
 ¦   ¦       qed_server.py
 ¦   ¦
-¦   +---web
+¦   +---web # shell HTML and nodom JS infra
 ¦           duck_module.js
 ¦           duck_test_query.html
 ¦           duck_test_scan.html
