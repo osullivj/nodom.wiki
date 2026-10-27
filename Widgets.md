@@ -63,9 +63,12 @@ Value cspecs: title, title_font, title_font_size, body_font, body_font_size, tab
 Address cspecs: cname, menu_pop, formats, xforms
 ```
 
-**Footer**
+**Footer**: a horizontal footer with a DB traffic light, a frames/sec indicator, a font scaling control and a style switch.
+```
+Value cspecs: show_footer_db, show_footer_fps, show_footer_font_scale, show_footer_style
+```
 
-**DebugFooter**
+**DebugFooter**: a horizontal footer with a DLC button and ID Stack and Metrics checkboxes.
 
 **DatePicker**
 
