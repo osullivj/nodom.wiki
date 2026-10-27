@@ -47,3 +47,24 @@ Address cspecs: text
 Value cspecs: tooltip
 Address cspecs: disabled, text
 ```
+
+### Compound widgets
+Compound widgets compose several ImGui widget function invocations to create a larger widget.
+
+**BulkTable**: render the contents of a BulkCache result set as a scrollable table with column headers.
+```
+Value cspecs: tooltip
+Address cspecs: disabled, text
+```
+
+**LiveTable**
+
+**Footer**
+
+**DebugFooter**
+
+**DatePicker**
+
+**DuckTableSummaryModal**
+
+**LoadingModal**
