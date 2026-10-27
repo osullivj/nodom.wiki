@@ -42,4 +42,8 @@ Address cspecs: cname, text
 Address cspecs: text
 ```
 
-**Button**
+**Button**: a clickable button, with text label, that can be enabled or disabled.
+```
+Value cspecs: tooltip
+Address cspecs: disabled, text
+```
