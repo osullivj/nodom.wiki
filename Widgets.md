@@ -31,8 +31,15 @@ Value cspecs: label, step, tooltip, buffer_size
 Address cspecs: cname, cindex
 ```
 
-**Checkbox**
+**Checkbox**: a checkbox with text label
+```
+Value cspecs: tooltip
+Address cspecs: cname, text
+```
 
-**Text**
+**Text**: a simple read only string
+```
+Address cspecs: text
+```
 
 **Button**
