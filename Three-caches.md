@@ -1,6 +1,6 @@
 NoDOM has three caches: the data layout cache, the bulk cache, and finally, the live cache. 
 
-<img width="2942" height="800" alt="nodom_browser_internals" src="https://github.com/user-attachments/assets/9ba9872c-198f-4a2a-8f11-ed0a7e9db1f1" />
+<img width="2250" height="600" alt="nodom_browser_internals" src="https://github.com/user-attachments/assets/9ba9872c-198f-4a2a-8f11-ed0a7e9db1f1" />
 
 
 **Data Layout Cache**: referred to as DLC or data lay in the code. The DLC holds the data and layout JSON delivered via WebSock once the initial HTTP GETs of shell.html, nodom.js and nodom.wasm have completed. Once the DLC has fetched data and layout JSON it uses emscripten::val to copy the data across from JSON into wasm memory. This is of critical importance as one of the biggest drags on wasm performance is crossing the JavaScript wasm boundary. The DLC's primary function is to ensure the render hot path is 100% in wasm.
