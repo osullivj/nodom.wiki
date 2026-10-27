@@ -20,8 +20,16 @@ Address cspecs: cname
 ```
 
 **InputTextArea**: an unconstrained multi-line text area. 
+```
+Value cspecs: label, text_flags, tooltip, buffer_size, line_height
+Address cspecs: cname
+```
 
-**Combo**
+**Combo**: a drop down style combo box selection.
+```
+Value cspecs: label, step, tooltip, buffer_size
+Address cspecs: cname, cindex
+```
 
 **Checkbox**
 
