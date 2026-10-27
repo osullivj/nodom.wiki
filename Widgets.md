@@ -53,11 +53,15 @@ Compound widgets compose several ImGui widget function invocations to create a l
 
 **BulkTable**: render the contents of a BulkCache result set as a scrollable table with column headers.
 ```
-Value cspecs: tooltip
-Address cspecs: disabled, text
+Value cspecs: title, title_font, title_font_size, body_font, body_font_size, table_flags, window_flags, column_flags, selectable_col
+Address cspecs: query_id, menu_pop
 ```
 
-**LiveTable**
+**LiveTable**: render the contents of the LiveCache as a scrollable table with column headers.
+```
+Value cspecs: title, title_font, title_font_size, body_font, body_font_size, table_flags, window_flags, column_flags, buffer_size, line_height, selectable_col
+Address cspecs: cname, menu_pop, formats, xforms
+```
 
 **Footer**
 
