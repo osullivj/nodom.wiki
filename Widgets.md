@@ -3,19 +3,21 @@ Native widgets are the thinnest wrappers around ImGui's own widget APIs.
 
 **InputInt**: an edit field constrained to integer input only. Immediately to the right of the edit field are plus and minus buttons. And finally, after the plus and minus buttons, there's a label.
 ```
-**Value cspecs**: label, step, step_fast, flags, tooltip
-**Address cspecs**: cname
+Value cspecs: label, step, step_fast, flags, tooltip
+Address cspecs: cname
 ```
 
 **InputDouble**: an edit field constrained to double input only. Immediately to the right of the edit field are plus and minus buttons. And finally, after the plus and minus buttons, there's a label.
 ```
-**Value cspecs**: label, step, step_fast, flags, tooltip, format
-**Address cspecs**: cname
+Value cspecs: label, step, step_fast, flags, tooltip, format
+Address cspecs: cname
 ```
 
 **InputString**: an unconstrained edit field permitting any text. To the right of the edit field there's a label.
-**Value cspecs**: label, text_flags, tooltip, buffer_size
-**Address cspecs**: cname
+```
+Value cspecs: label, text_flags, tooltip, buffer_size
+Address cspecs: cname
+```
 
 **InputTextArea**: an unconstrained multi-line text area. 
 
