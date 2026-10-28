@@ -1,6 +1,7 @@
 Bear in mind that C++ processes must be launched with NoDOM env vars set. Which means it must be run in a command prompt where you've executed the `ndroot,ndinit,ndide` sequence. Python example server processes are less demanding and can be launched without any specific env var requirements.
 
-**add_server**: to run the Python server for the breadboard client on port 8890...
+### add_server
+**breadboard**: to run the Python server for the breadboard client on port 8890...
 ```
 cd %ND_HOME%\src\py
 ..\..\venv\scripts\python add_server.py --port=8890
@@ -10,12 +11,12 @@ And to run the breadboard client itself...
 cd %ND_HOME%
 src\cpp\release\breadboard add %ND_HOME%\cfg
 ```
-To run add_server with the wasm client we start the server on port 443...
+**wasm**: to run add_server with the wasm client we start the server on port 443...
 ```
 cd %ND_HOME%\src\py
 ..\..\venv\scripts\python add_server.py --port=443
 ```
-Then start Chrome and navigate to `https://localhost/add.html`
+Then start Chrome and navigate to `https://localhost/add.html`. You will have to dismiss warnings about an unknown cert.
 
 **fin_server**
 
