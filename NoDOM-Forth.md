@@ -19,9 +19,4 @@ NoDOM has an embedded Forth subsystem: NoDOM Forth, or "NDF". Think of it as NoD
     }
 }
 ```
-
-**Data**
-```
-"sub_disabled": True,
-"unsub_disabled": False,
-```
+Both button widgets have `cspec:disabled` defined, but the expression on the RHS is not a simple reference. It's a Forth expression in Reverse Polish Notation. `ticker_symbols` and `inst_sel_key` are both elements in `data`; `not` and `in` are both operators, or `words` in Forth-speak.
