@@ -7,40 +7,38 @@ Data, events and actions are three key NoDOM organisational principles. Recall t
   "op1_plus_op2":5
 }
 ```
-...and layout looks like this...
+...and layout looks like this (simplified)...
 ```
 [
     {
+      "rname": "Home"
+      "cspec": {
+        "title": "Server side addition",
+        "title_font": "Arial"
+      },
       "children": [
         {
+          "rname": "InputInt"
           "cspec": {
             "cname": "op1",
             "step": 1
-          },
-          "rname": "InputInt"
+          }
         },
         {
+          "rname": "InputInt"
           "cspec": {
             "cname": "op2",
             "step": 2
-          },
-          "rname": "InputInt"
+          }
         },
         {
+          "rname": "InputInt"
           "cspec": {
             "cname": "op1_plus_op2",
             "flags": 512
-          },
-          "rname": "InputInt"
-        },
-      ],
-      "cspec": {
-        "menubar": "home_menu_bar",
-        "title": "Server side addition",
-        "title_font": "Arial",
-        "window_flags": 1024
-      },
-      "rname": "Home"
+          }
+        }
+      ]
     },
     {
       "rname": "LoadingModal",
@@ -52,7 +50,7 @@ Data, events and actions are three key NoDOM organisational principles. Recall t
         "spinner_thickness": 4,
         "title": "Menu modal...",
         "title_font": "Arial"
-      },
-    }
+      }
+   }
 ]
 ```
