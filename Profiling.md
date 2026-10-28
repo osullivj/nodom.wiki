@@ -1,0 +1,3 @@
+### Data Oriented C++
+__Plan to throw one away, you will anyway...__
+At the time of writing (2026-10-28) NoDOM is on its third implementation. [The first](https://github.com/osullivj/imgui-jswt) was based on [imgui-js](https://github.com/flyover/imgui-js). That initial implementation quickly broke down as the volume of data climbed, since it expresses app logic in TypeScript. So the second version rewrote the render engine logic in C++, but left data and layout as JSON objects. It was quicker than the first, but suffered from crossing the `emscripten::val` boundary too frequently.
