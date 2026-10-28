@@ -34,12 +34,12 @@ And then to run the breadboard client itself...
 cd %ND_HOME%
 src\cpp\release\breadboard fin %ND_HOME%\cfg
 ```
-**wasm**: to run add_server with the wasm client we start the server on port 443...
+**wasm**: to run fin_server with the wasm client we start the server on port 443...
 ```
 cd %ND_HOME%\src\py
-..\..\venv\scripts\python add_server.py --port=443
+..\..\venv\scripts\python fin_server.py --port=443 --emu
 ```
-Then start Chrome and navigate to `https://localhost/add.html`. You will have to dismiss warnings about an unknown cert. And you might want to do a ctrl-sh-I to bring up the Chrome debugger so you can read the console log.
+Then start Chrome and navigate to `https://localhost/fin.html`. NB you do not need a separate pq_server instance on 443 when fin_server itself is on port 443.
 
 ### qed_server
 **breadboard**: to run the Python server for the breadboard client on port 8890...
