@@ -42,19 +42,19 @@ cd %ND_HOME%\src\py
 Then start Chrome and navigate to `https://localhost/fin.html`. NB you do not need a separate pq_server instance on 443 when fin_server itself is on port 443.
 
 ### qed_server
-**breadboard**: to run the Python server for the breadboard client on port 8890...
+**breadboard**: to run the Python qed_server for the breadboard client on port 8890...
 ```
 cd %ND_HOME%\src\py
-..\..\venv\scripts\python add_server.py --port=8890
+..\..\venv\scripts\python qed_server.py --port=8890
 ```
 And to run the breadboard client itself...
 ```
 cd %ND_HOME%
-src\cpp\release\breadboard add %ND_HOME%\cfg
+src\cpp\release\breadboard qed %ND_HOME%\cfg
 ```
 **wasm**: to run add_server with the wasm client we start the server on port 443...
 ```
 cd %ND_HOME%\src\py
-..\..\venv\scripts\python add_server.py --port=443
+..\..\venv\scripts\python qed_server.py --port=443
 ```
-Then start Chrome and navigate to `https://localhost/add.html`. You will have to dismiss warnings about an unknown cert. And you might want to do a ctrl-sh-I to bring up the Chrome debugger so you can read the console log.
+Then start Chrome and navigate to `https://localhost/qed.html`. 
