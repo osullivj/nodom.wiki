@@ -96,6 +96,43 @@ Value cspecs: title, title_font, title_font_size, body_font, body_font_size, spi
 Address cspecs: query_id
 ```
 
+### Grouping widgets
+**BeginChild**: begin a child window
+```
+Value cspecs: title, height, width, window_flags
+Address cspecs:
+```
+
+**EndChild**: end a child window
+```
+Value cspecs: 
+Address cspecs:
+```
+
+**BeginGroup**: being a group. A group collects child widgets as a single item with a single bounding box.
+```
+Value cspecs: 
+Address cspecs:
+```
+
+**EndGroup**: end a group
+```
+Value cspecs: 
+Address cspecs:
+```
+
+**PushFont**: start the use of a specific font
+```
+Value cspecs: font, font_size
+Address cspecs:
+```
+
+**PopFont**: end the use of a specific font
+```
+Value cspecs: 
+Address cspecs:
+```
+
 ### Layout widgets
 Imgui uses a simple flow based layout model. The layout widgets enable UI developers to control that model flow. None of them have any cspecs.
 
