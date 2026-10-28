@@ -97,6 +97,12 @@ Address cspecs: query_id
 ```
 
 ### Grouping widgets
+**Home**: is a special widget. All NoDOM apps must have one, and one only, `Home` instance.
+```
+Value cspecs: title, title_font, title_font_size, window_flags
+Address cspecs: menu_bar, menu_pop
+```
+
 **BeginChild**: begin a child window
 ```
 Value cspecs: title, height, width, window_flags
