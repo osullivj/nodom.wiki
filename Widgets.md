@@ -95,3 +95,16 @@ Address cspecs: query_id
 Value cspecs: title, title_font, title_font_size, body_font, body_font_size, spinner_thickness, spinner_radius, window_flags
 Address cspecs: query_id
 ```
+
+### Layout widgets
+Imgui uses a simple flow based layout model. The layout widgets enable UI developers to control that model flow. None of them have any cspecs.
+
+**Separator**: a vertical break. Use one to force layout to the "next row".
+
+**SameLine**: try and put the next widget on the same line as previous.
+
+**NewLine**: the opposite of SameLine.
+
+**Spacing**: inject vertical spacing.
+
+**AlignTextToFramePadding**: vertically align next text with FramePadding.y
