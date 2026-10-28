@@ -1,3 +1,4 @@
+### Data & layout
 Data, events and actions are three key NoDOM organisational principles. Recall the NoDOM app loading process; once the wasm render engine has started it makes two WebSock requests. Firstly data, then layout. Consider the add_server example. For add_server, a minimal sample, data is a simple JSON object like so...
 
 ```
@@ -54,4 +55,4 @@ Data, events and actions are three key NoDOM organisational principles. Recall t
    }
 ]
 ```
-Note how the three `InputInt` widgets all have `cspec:cname` referring to the data elements that the widgets edit. NoDOM expects data to be a JSON object, and it expects layout to be a JSON list. Layout is always and only ever a list of widgets. Group widgets, including `Home` can have children.
+Note how the three `InputInt` widgets all have `cspec:cname` referring to the data elements that the widgets edit. NoDOM expects data to be a JSON object, and it expects layout to be a JSON list. Layout is always and only ever a list of widgets. Group widgets, including `Home` can have children. That, in summary, is how NoDOM declares and connects widgets. However, there is much more than just raw layout and data to a functioning web app, and that's where events, actions, menus, functions, types and imports enter the picture.
