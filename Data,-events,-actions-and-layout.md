@@ -165,4 +165,4 @@ The MemoryEditor widget needs three pieces of information: a title, an address, 
     }
 }
 ```
-Bulk cache tables can export metadata related to GUI events. In the 
+Bulk cache tables can export metadata related to GUI events. In the fin_server example the top pane has the instruments table. So the fragment above exposes the selected row and column for the `query_inst_tbl_qid` result set. And it exposes those two data as `inst_sel_row` and `inst_sel_col`. `selection_col` specifies the column that will provide the selected_key.
