@@ -97,7 +97,7 @@ In the C++ source you'll find action reified as `struct NDAction`. An action has
 In the `DuckDB.Online` example above we have an four step **action sequence**. Action sequences have implicit gating; which means that the next action in a sequence is not initiated until the prior action has completed. So in our example sequence that means step two (`action:Query`) will not execute until step one (`action:Command`) we've received a response with `nd_type:CommandResult`. So, to summarise, entities emit events which may trigger actions, which may trigger further events in turn.
 
 ### Menus & Functions
-You won't be surprised to learn that menus generate `Menu` events. In the add_server example the main menubar is wired to perform increment and decrement functions by calling out to JS functions. Here is the entire data section from add_server, as opposed to the parial one at the top of the page...
+You won't be surprised to learn that menus generate `Menu` events. In the add_server example the main menubar is wired to perform increment and decrement functions by calling out to JS functions. Here is the entire data section from add_server, as opposed to the partial one at the top of the page...
 ```
 ADDITION_DATA = dict(
     op1=2,
@@ -134,4 +134,7 @@ ADDITION_DATA = dict(
     },
 )
 ```
-In the `data` section above we define an action sequence for each of the four menu items we have spread across the two menus on the menubar. 
+In the `data` section above we define an action sequence for each of the four menu items we have spread across the two menus on the menubar. The JavaScript source for the four functions is in `src/web/incdec.js`. 
+
+### Types and Imports
+In many cases we can deduce the type of an element in `data` from context. Consider the `Combo` widget use of `cspec:cindex`, an index into the combo list. Obviously it must be an integer. What about a `data` element that is not referenced by any widget? In that scenario we can use an `imports` subsection in data to specify the types...
