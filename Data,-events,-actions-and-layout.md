@@ -58,7 +58,7 @@ Data, events and actions are three key NoDOM organisational principles. Recall t
 Note how the three `InputInt` widgets all have `cspec:cname` referring to the data elements that the widgets edit. NoDOM expects data to be a JSON object, and it expects layout to be a JSON list. Layout is always and only ever a list of widgets. Group widgets, including `Home` can have children. That, in summary, is how NoDOM declares and connects widgets. However, there is much more than just raw layout and data to a functioning web app, and that's where , actions, events, menus, functions, types and imports enter the picture.
 
 ### Actions & Events
-Actions and events are closely coupled. Consider this excerpt from the fin_server data section. Within data there are several reserved keywords: actions, menus, functions, types and imports. We should also mention entities here; an entity is the natural complement to an event. Specifically, an entity is an event source. In this case the entity is `DuckDB`, and the event is `Online`.
+Actions and events are closely coupled. Consider this excerpt from the fin_server data section. Within data there are several reserved keywords: actions, menus, functions, types and imports. We should also mention entities here; an entity is the natural complement to an event. Specifically, an entity is an event source. In this case the entity is `DuckDB`, and the event is `Online`. The value assigned to `actions["DuckDB.Online"]` is a list of four actions.
 ```
 "actions": {
     "DuckDB.Online": [
@@ -84,4 +84,13 @@ Actions and events are closely coupled. Consider this excerpt from the fin_serve
         }
     ]
 }
+```
+In the C++ source you'll find action reified as `struct NDAction`. An action has
+```
+push_ui: a unique widget_id
+pop_ui: RenderMethod of the widget we're popping eg RenderCombo
+action: Command|Query|BatchRequest|FunctionSync|FunctionAsync|LiveRequest
+entity_id:
+cname:
+ctype:
 ```
