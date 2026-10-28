@@ -137,4 +137,15 @@ ADDITION_DATA = dict(
 In the `data` section above we define an action sequence for each of the four menu items we have spread across the two menus on the menubar. The JavaScript source for the four functions is in `src/web/incdec.js`. 
 
 ### Types and Imports
-In many cases we can deduce the type of an element in `data` from context. Consider the `Combo` widget use of `cspec:cindex`, an index into the combo list. Obviously it must be an integer. What about a `data` element that is not referenced by any widget? In that scenario we can use an `imports` subsection in data to specify the types...
+In many cases we can deduce the type of an element in `data` from context. Consider the `Combo` widget use of `cspec:cindex`, an index into the combo list. Obviously it must be an integer. What about a `data` element that is not referenced by any widget? In that scenario we introduce a `types` subsection in data...
+```
+"mem_edit_addr": 0,
+"mem_edit_size": 0,
+"mem_edit_text": "mem_edit_window_title",
+"types": {
+    "cdInt": ["mem_edit_size"],
+    "cdStr": ["mem_edit_text"],
+    "cdPtr": ["mem_edit_addr"]
+}
+```
+The MemoryEditor widget needs three pieces of information: a title, an address, and a size. And it accesses those values via address cspecs, so we cannot know at load time which `data` elements will be used. So we create three slots under `data`, which are not directly referenced by any widget. Since there are no direct refs, we cannot deduce types. Instead we specify them in the types section. One further note on cdPtr: this is a type that does not occur in JSON. But we need it so we can declare th that `mem_edit_addr` will be used to store a pointer.
