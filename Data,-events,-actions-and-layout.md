@@ -87,9 +87,9 @@ Actions and events are closely coupled. Consider this excerpt from the fin_serve
 ```
 In the C++ source you'll find action reified as `struct NDAction`. An action has
 
-* push_ui: a unique widget_id
-* pop_ui: RenderMethod of the widget we're popping eg RenderCombo
-* action: Command|Query|BatchRequest|FunctionSync|FunctionAsync|LiveRequest
-* entity_id:
-* cname:
-* ctype:
+* `push_ui`: a unique widget_id
+* `pop_ui`: RenderMethod of the widget we're popping eg RenderCombo
+* `action`: Command|Query|BatchRequest|FunctionSync|FunctionAsync|LiveRequest
+* `entity_id`:
+* `cname`:
+* `ctype`:
