@@ -69,12 +69,29 @@ Address cspecs: cname, menu_pop, formats, xforms
 **Footer**: a horizontal footer with a DB traffic light, a frames/sec indicator, a font scaling control and a style switch.
 ```
 Value cspecs: show_footer_db, show_footer_fps, show_footer_font_scale, show_footer_style
+Address cspecs:
 ```
 
 **DebugFooter**: a horizontal footer with a DLC button and ID Stack and Metrics checkboxes.
+```
+Value cspecs:
+Address cspecs:
+```
 
 **DatePicker**
+```
+Value cspecs: label, year_month_font, year_month_font_size, day_date_font, day_date_font_size, table_flags, combo_flags
+Address cspecs: cname
+```
 
 **DuckTableSummaryModal**
+```
+Value cspecs: title, title_font, title_font_size, body_font, body_font_size, table_flags, window_flags, column_flags, button_font, button_font_size
+Address cspecs: query_id
+```
 
 **LoadingModal**
+```
+Value cspecs: title, title_font, title_font_size, body_font, body_font_size, spinner_thickness, spinner_radius, window_flags
+Address cspecs: query_id
+```
