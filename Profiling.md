@@ -10,4 +10,4 @@ At the time of writing (2026-10-28) NoDOM is on its third implementation. [The f
 
 As I rewrote the code I used Microsoft's PIX profiler from the Game Dev Kit. 
 
-<img width="1925" height="1038" alt="pix_profile" src="https://github.com/user-attachments/assets/defcb623-8bad-40ce-a34a-86855d799f7a" />
+<img width="1925" height="600" alt="pix_profile" src="https://github.com/user-attachments/assets/defcb623-8bad-40ce-a34a-86855d799f7a" />
