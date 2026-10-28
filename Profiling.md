@@ -8,6 +8,6 @@ At the time of writing (2026-10-28) NoDOM is on its third implementation. [The f
 * Free the CPU by moving work to the GPU
 * Serverisation: threading, logging, monitoring and work queues are good for the server side, so let's use them on the client too
 
-As I rewrote the code I used Microsoft's PIX profiler from the Game Dev Kit. 
+As I rewrote the code I used Microsoft's PIX profiler from the Game Dev Kit. In the screenshot below you can see I was working on eliminating invocations of `std::map::operator[]` from the render hotpath.
 
 <img width="1925" height="600" alt="pix_profile" src="https://github.com/user-attachments/assets/defcb623-8bad-40ce-a34a-86855d799f7a" />
