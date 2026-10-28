@@ -54,3 +54,4 @@ Data, events and actions are three key NoDOM organisational principles. Recall t
    }
 ]
 ```
+Note how the three `InputInt` widgets all have `cspec:cname` referring to the data elements that the widgets edit. NoDOM expects data to be a JSON object, and it expects layout to be a JSON list. Layout is always and only ever a list of widgets. Group widgets, including `Home` can have children.
