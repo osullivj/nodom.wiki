@@ -148,4 +148,20 @@ In many cases we can deduce the type of an element in `data` from context. Consi
     "cdPtr": ["mem_edit_addr"]
 }
 ```
-The MemoryEditor widget needs three pieces of information: a title, an address, and a size. And it accesses those values via address cspecs, so we cannot know at load time which `data` elements will be used. So we create three slots under `data`, which are not directly referenced by any widget. Since there are no direct refs, we cannot deduce types. Instead we specify them in the types section. One further note on cdPtr: this is a type that does not occur in JSON. But we need it so we can declare th that `mem_edit_addr` will be used to store a pointer.
+The MemoryEditor widget needs three pieces of information: a title, an address, and a size. And it accesses those values via address cspecs, so we cannot know at load time which `data` elements will be used. So we create three slots under `data`, which are not directly referenced by any widget. Since there are no direct refs, we cannot deduce types. Instead we specify them in the types section. One further note on cdPtr: this is a type that does not occur in JSON. But we need it so we can declare that `mem_edit_addr` will be used to store a pointer.
+
+**Imports** are used to expose system metadata within `data`. The fin_server example
+```
+"inst_sel_col": 0,
+"inst_sel_row": 0,
+"inst_sel_key": "",
+"imports": {
+    "bulk": {
+        "query_inst_tbl_qid": {
+            "selection_col": "inst_sel_col",
+            "selected_row": "inst_sel_row",
+            "selected_key": "inst_sel_key",
+        }
+    }
+}
+```
