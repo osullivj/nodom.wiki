@@ -16,7 +16,7 @@ src\cpp\release\breadboard add %ND_HOME%\cfg
 cd %ND_HOME%\src\py
 ..\..\venv\scripts\python add_server.py --port=443
 ```
-Then start Chrome and navigate to `https://localhost/add.html`. You will have to dismiss warnings about an unknown cert.
+Then start Chrome and navigate to `https://localhost/add.html`. You will have to dismiss warnings about an unknown cert. And you might want to do a ctrl-sh-I to bring up the Chrome debugger so you can read the console log.
 
 **fin_server**
 
