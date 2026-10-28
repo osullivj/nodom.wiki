@@ -150,7 +150,7 @@ In many cases we can deduce the type of an element in `data` from context. Consi
 ```
 The MemoryEditor widget needs three pieces of information: a title, an address, and a size. And it accesses those values via address cspecs, so we cannot know at load time which `data` elements will be used. So we create three slots under `data`, which are not directly referenced by any widget. Since there are no direct refs, we cannot deduce types. Instead we specify them in the types section. One further note on cdPtr: this is a type that does not occur in JSON. But we need it so we can declare that `mem_edit_addr` will be used to store a pointer.
 
-**Imports** are used to expose system metadata within `data`. The fin_server example
+**Imports** are used to expose system metadata within `data`. The fin_server example exports selection info from the instruments table.
 ```
 "inst_sel_col": 0,
 "inst_sel_row": 0,
@@ -165,3 +165,4 @@ The MemoryEditor widget needs three pieces of information: a title, an address, 
     }
 }
 ```
+Bulk cache tables can export metadata related to GUI events. In the 
