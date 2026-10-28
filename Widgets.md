@@ -1,3 +1,6 @@
+### Terminology
+**cspec**: cache specifier. cspecs may be "value" or "address". Examples of value cspecs include title, font and step. In the original JSON the right hand side (RHS) of the assignment is a literal value. Address cspecs have the key of a top level member of data as the value. Think of the RHS as being like a pointer; hence the term address.
+
 ### Native widgets
 Native widgets are the thinnest wrappers around ImGui's own widget APIs.
 
