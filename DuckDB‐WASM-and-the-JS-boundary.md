@@ -12,3 +12,11 @@ So I had (2026-11-18) a gnarly bug in the JS-WASM layer. When the last column in
  
 <img width="2000" height="1200" alt="nodom_wasm_dbg" src="https://github.com/user-attachments/assets/83ef5cae-bbf3-4ca0-bdc5-50198ec0bccd" />
 
+Here are the four commits I made earlier to fix...
+
+[https://github.com/osullivj/nodom/commit/3a1d6f501a8fc98f0717fe243a5853323a052779](three distinct cases for writing to wasm mem; Date/Float/Timestamp)
+[https://github.com/osullivj/nodom/commit/c6d8d343230afe01767ff342e22544a42319bb91](ensure the *64Arrays never have an odd size due to word boundaries)
+[https://github.com/osullivj/nodom/commit/5a767e3c35ad2397b8851bb35344f119bddbf69b](js was working in 32 bit words, and cpp in 64bit)
+[https://github.com/osullivj/nodom/commit/d0ceef7d21f5dc0e2e8d822a9ab4387915bdaba2](wasm colm preamble wasn't included in size calc)
+
+I was amazed to discover that Flat64Array does not throw an exception on an out of bounds write in Chrome in `batch_materializer`. 
