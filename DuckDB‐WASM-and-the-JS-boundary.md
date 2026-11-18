@@ -8,5 +8,7 @@ async function* batch_generator(query_id, duck_conn, duck_result) {
   duck_conn.close();
 }
 ```
-
+So I had (2026-11-18) a gnarly bug in the JS-WASM layer. When the last column in a result set was type DOUBLE, the last two rows were always 0.0. It smelled like an off by one, or misalignment. But I'm still fairly new to coding [Float|Uint]64Array JS/WASM memory sharing, so I haven't yet developed the reflexes that come into play when I diagnose a `SIGSEGV` with `strace` and see a `nullptr` in a `strcpy` invocation. I proceeded with a unit test that exhibited the bug and paired down the test data to the smallest symptomatic set. Then I stepped through in the Chrome debugger making notes on memory layout as I went along...
+ 
 <img width="2000" height="1200" alt="nodom_wasm_dbg" src="https://github.com/user-attachments/assets/83ef5cae-bbf3-4ca0-bdc5-50198ec0bccd" />
+
